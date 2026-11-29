@@ -18436,5 +18436,163 @@
         "slot": 9
       }
     }
+  },
+  "2026-11-30": {
+    "date": "2026-11-30",
+    "schedule": "E-chat-hot10",
+    "flags": [],
+    "yesterday_flags_carried": [],
+    "slots": {
+      "0": {
+        "id": "hot-bcad99bbdb",
+        "kind": "hot",
+        "topic": "金融",
+        "theme": "news",
+        "text": "iDeCo拠出額、会社員の月額上限は6.2万円に拡大 12月から\n\n積立の画面は開かなかった\nこういうニュース、見る派？",
+        "consistency": {
+          "sets": [],
+          "forbids": [],
+          "requires": [],
+          "time": "any",
+          "weekdays": null
+        },
+        "slot": 0
+      },
+      "1": {
+        "id": "hot-2c269b8ed6",
+        "kind": "hot",
+        "topic": "金融",
+        "theme": "news",
+        "text": "敦賀市の水道料金減免延長へ 物価高騰対策で予算案に盛り込む\n\nで、毎月の積立額は何も変えてない\n動かす人いる？",
+        "consistency": {
+          "sets": [],
+          "forbids": [],
+          "requires": [],
+          "time": "any",
+          "weekdays": null
+        },
+        "slot": 1
+      },
+      "2": {
+        "id": "hot-ebb43a8946",
+        "kind": "hot",
+        "topic": "金融",
+        "theme": "news",
+        "text": "投資クイズ】「こどもNISA」2027年開始、ジュニアNISAとの違いは？\n\n見出しだけ見て、中身は読んでない\n同じ人いる？",
+        "consistency": {
+          "sets": [],
+          "forbids": [],
+          "requires": [],
+          "time": "any",
+          "weekdays": null
+        },
+        "slot": 2
+      },
+      "3": {
+        "id": "hot-eaee73e4dc",
+        "kind": "hot",
+        "topic": "金融",
+        "theme": "news",
+        "text": "NISAが3000万口座を突破 「若年層」による再加速と今後\n\n不安にはなるけど、今日やること増えない\nどう受け取ってる？",
+        "consistency": {
+          "sets": [],
+          "forbids": [],
+          "requires": [],
+          "time": "any",
+          "weekdays": null
+        },
+        "slot": 3
+      },
+      "4": {
+        "id": "hot-f0cb8df261",
+        "kind": "hot",
+        "topic": "金融",
+        "theme": "news",
+        "text": "日経平均6万円回復試す、円の下値余地は限定的 今週の市場・予定\n\nタイムラインで見て、証券アプリは閉じた\n開いた人いる？",
+        "consistency": {
+          "sets": [],
+          "forbids": [],
+          "requires": [],
+          "time": "any",
+          "weekdays": null
+        },
+        "slot": 4
+      },
+      "5": {
+        "id": "hot-933899ce36",
+        "kind": "hot",
+        "topic": "金融",
+        "theme": "news",
+        "text": "卵価格が高止まり 年末の需要増でさらなる値上がり懸念 養鶏場コスト増、円安響く\n\n生活がすぐ変わる気がしないのに、目は止まる\n気にしてる？",
+        "consistency": {
+          "sets": [],
+          "forbids": [],
+          "requires": [],
+          "time": "any",
+          "weekdays": null
+        },
+        "slot": 5
+      },
+      "6": {
+        "id": "hot-4cccc80ecc",
+        "kind": "hot",
+        "topic": "金融",
+        "theme": "news",
+        "text": "〔GRAPHIC〕米株急落後のドル高、海外投資家の為替ヘッジ調整が背景 | ロイター\n\n積立の画面は開かなかった\nこういうニュース、見る派？",
+        "consistency": {
+          "sets": [],
+          "forbids": [],
+          "requires": [],
+          "time": "any",
+          "weekdays": null
+        },
+        "slot": 6
+      },
+      "7": {
+        "id": "hot-aeb5260e54",
+        "kind": "hot",
+        "topic": "金融",
+        "theme": "news",
+        "text": "日経平均は続落を回避､この先は保ち合い継続かトレンド転換か\n\nで、毎月の積立額は何も変えてない\n動かす人いる？",
+        "consistency": {
+          "sets": [],
+          "forbids": [],
+          "requires": [],
+          "time": "any",
+          "weekdays": null
+        },
+        "slot": 7
+      },
+      "8": {
+        "id": "hot-1f1a5abc2d",
+        "kind": "hot",
+        "topic": "金融",
+        "theme": "news",
+        "text": "10月の生産者物価14％上昇、８カ月連続加速\n\n見出しだけ見て、中身は読んでない\n同じ人いる？",
+        "consistency": {
+          "sets": [],
+          "forbids": [],
+          "requires": [],
+          "time": "any",
+          "weekdays": null
+        },
+        "slot": 8
+      },
+      "9": {
+        "id": "hot-93d3346fc1",
+        "kind": "hot",
+        "topic": "金融",
+        "theme": "news",
+        "text": "日経平均終値は2207円高の5万8644円フアン氏の復帰好感一時2800円超値上がり\n\n不安にはなるけど、今日やること増えない\nどう受け取ってる？",
+        "consistency": {
+          "sets": [],
+          "forbids": [],
+          "requires": [],
+          "time": "any",
+          "weekdays": null
+        },
+        "slot": 9
+      }
+    }
   }
 }
