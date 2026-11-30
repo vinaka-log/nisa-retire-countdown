@@ -489,7 +489,8 @@
     "hot-4cccc80ecc",
     "hot-aeb5260e54",
     "hot-1f1a5abc2d",
-    "hot-93d3346fc1"
+    "hot-93d3346fc1",
+    "hot-bcad99bbdb"
   ],
   "history": [
     {
@@ -2450,6 +2451,10 @@
     },
     {
       "id": "hot-93d3346fc1",
+      "date": "2026-11-30"
+    },
+    {
+      "id": "hot-bcad99bbdb",
       "date": "2026-11-30"
     }
   ]
