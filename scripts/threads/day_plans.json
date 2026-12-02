@@ -18910,5 +18910,163 @@
         "slot": 9
       }
     }
+  },
+  "2026-12-03": {
+    "date": "2026-12-03",
+    "schedule": "E-chat-hot10",
+    "flags": [],
+    "yesterday_flags_carried": [],
+    "slots": {
+      "0": {
+        "id": "hot-1c60552dd7",
+        "kind": "hot",
+        "topic": "金融",
+        "theme": "news",
+        "text": "円安が誘う日銀利上げ 盛り返す27年「3カ月に1回」説\n\n積立の画面は開かなかった\nこういうニュース、見る派？",
+        "consistency": {
+          "sets": [],
+          "forbids": [],
+          "requires": [],
+          "time": "any",
+          "weekdays": null
+        },
+        "slot": 0
+      },
+      "1": {
+        "id": "hot-96cc3ea816",
+        "kind": "hot",
+        "topic": "金融",
+        "theme": "news",
+        "text": "ドル円、１６０円台に伸び悩む\n\nで、毎月の積立額は何も変えてない\n動かす人いる？",
+        "consistency": {
+          "sets": [],
+          "forbids": [],
+          "requires": [],
+          "time": "any",
+          "weekdays": null
+        },
+        "slot": 1
+      },
+      "2": {
+        "id": "hot-382cf35752",
+        "kind": "hot",
+        "topic": "金融",
+        "theme": "news",
+        "text": "個人消費の弱さの原因は、住宅ローン金利上昇か？株安か？ 野村證券・岡崎康平\n\n見出しだけ見て、中身は読んでない\n同じ人いる？",
+        "consistency": {
+          "sets": [],
+          "forbids": [],
+          "requires": [],
+          "time": "any",
+          "weekdays": null
+        },
+        "slot": 2
+      },
+      "3": {
+        "id": "hot-74004e60a4",
+        "kind": "hot",
+        "topic": "金融",
+        "theme": "news",
+        "text": "日銀為替市況 午後５時時点、１６０円８４～８５銭のドル高・円安\n\n不安にはなるけど、今日やること増えない\nどう受け取ってる？",
+        "consistency": {
+          "sets": [],
+          "forbids": [],
+          "requires": [],
+          "time": "any",
+          "weekdays": null
+        },
+        "slot": 3
+      },
+      "4": {
+        "id": "hot-c461cdcbf1",
+        "kind": "hot",
+        "topic": "金融",
+        "theme": "news",
+        "text": "為替変動と企業の行動（9）為替リスクを負担するのは誰か\n\nタイムラインで見て、証券アプリは閉じた\n開いた人いる？",
+        "consistency": {
+          "sets": [],
+          "forbids": [],
+          "requires": [],
+          "time": "any",
+          "weekdays": null
+        },
+        "slot": 4
+      },
+      "5": {
+        "id": "hot-bc9de66112",
+        "kind": "hot",
+        "topic": "金融",
+        "theme": "news",
+        "text": "片山財務相、断固たる措置を取る方針「変わりない」 為替円安をけん制\n\n生活がすぐ変わる気がしないのに、目は止まる\n気にしてる？",
+        "consistency": {
+          "sets": [],
+          "forbids": [],
+          "requires": [],
+          "time": "any",
+          "weekdays": null
+        },
+        "slot": 5
+      },
+      "6": {
+        "id": "hot-f18a443f78",
+        "kind": "hot",
+        "topic": "金融",
+        "theme": "news",
+        "text": "ドル円、１６１円台に上昇 介入警戒感が高まる 日米財務相が電話会談\n\n積立の画面は開かなかった\nこういうニュース、見る派？",
+        "consistency": {
+          "sets": [],
+          "forbids": [],
+          "requires": [],
+          "time": "any",
+          "weekdays": null
+        },
+        "slot": 6
+      },
+      "7": {
+        "id": "hot-3080421252",
+        "kind": "hot",
+        "topic": "金融",
+        "theme": "news",
+        "text": "ドル円のピボットは１６１．０５円付近\n\nで、毎月の積立額は何も変えてない\n動かす人いる？",
+        "consistency": {
+          "sets": [],
+          "forbids": [],
+          "requires": [],
+          "time": "any",
+          "weekdays": null
+        },
+        "slot": 7
+      },
+      "8": {
+        "id": "hot-67145ce9fb",
+        "kind": "hot",
+        "topic": "金融",
+        "theme": "news",
+        "text": "FX実践解説、円全面安「ドル円、介入期待相場へ」（2026年12月2日）\n\n見出しだけ見て、中身は読んでない\n同じ人いる？",
+        "consistency": {
+          "sets": [],
+          "forbids": [],
+          "requires": [],
+          "time": "any",
+          "weekdays": null
+        },
+        "slot": 8
+      },
+      "9": {
+        "id": "hot-cf8daed6d6",
+        "kind": "hot",
+        "topic": "金融",
+        "theme": "news",
+        "text": "米３０年固定金利は７．２８％、住宅ローン申請指数は－３．６％\n\n不安にはなるけど、今日やること増えない\nどう受け取ってる？",
+        "consistency": {
+          "sets": [],
+          "forbids": [],
+          "requires": [],
+          "time": "any",
+          "weekdays": null
+        },
+        "slot": 9
+      }
+    }
   }
 }
