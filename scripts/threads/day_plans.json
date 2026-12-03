@@ -19068,5 +19068,163 @@
         "slot": 9
       }
     }
+  },
+  "2026-12-04": {
+    "date": "2026-12-04",
+    "schedule": "E-chat-hot10",
+    "flags": [],
+    "yesterday_flags_carried": [],
+    "slots": {
+      "0": {
+        "id": "hot-1fb1523b71",
+        "kind": "hot",
+        "topic": "金融",
+        "theme": "news",
+        "text": "日銀 利上げの障壁は消えつつある | 藤代 宏一 | 第一ライフ資産運用経済研究所\n\n積立の画面は開かなかった\nこういうニュース、見る派？",
+        "consistency": {
+          "sets": [],
+          "forbids": [],
+          "requires": [],
+          "time": "any",
+          "weekdays": null
+        },
+        "slot": 0
+      },
+      "1": {
+        "id": "hot-3ff64d724d",
+        "kind": "hot",
+        "topic": "金融",
+        "theme": "news",
+        "text": "日銀12月利上げへ最終盤、円安160円台が突きつける「物価2％定着」の宿題\n\nで、毎月の積立額は何も変えてない\n動かす人いる？",
+        "consistency": {
+          "sets": [],
+          "forbids": [],
+          "requires": [],
+          "time": "any",
+          "weekdays": null
+        },
+        "slot": 1
+      },
+      "2": {
+        "id": "hot-6565d08f98",
+        "kind": "hot",
+        "topic": "金融",
+        "theme": "news",
+        "text": "為替介入のトリガーは？\n\n見出しだけ見て、中身は読んでない\n同じ人いる？",
+        "consistency": {
+          "sets": [],
+          "forbids": [],
+          "requires": [],
+          "time": "any",
+          "weekdays": null
+        },
+        "slot": 2
+      },
+      "3": {
+        "id": "hot-4b8c4518bf",
+        "kind": "hot",
+        "topic": "金融",
+        "theme": "news",
+        "text": "ドル円一時１６０．１９レベル、リスク回避の動き\n\n不安にはなるけど、今日やること増えない\nどう受け取ってる？",
+        "consistency": {
+          "sets": [],
+          "forbids": [],
+          "requires": [],
+          "time": "any",
+          "weekdays": null
+        },
+        "slot": 3
+      },
+      "4": {
+        "id": "hot-2ca1a4435e",
+        "kind": "hot",
+        "topic": "金融",
+        "theme": "news",
+        "text": "日銀が追加利上げの公算 1.5%に\n\nタイムラインで見て、証券アプリは閉じた\n開いた人いる？",
+        "consistency": {
+          "sets": [],
+          "forbids": [],
+          "requires": [],
+          "time": "any",
+          "weekdays": null
+        },
+        "slot": 4
+      },
+      "5": {
+        "id": "hot-998900770a",
+        "kind": "hot",
+        "topic": "金融",
+        "theme": "news",
+        "text": "片山財務相、為替動向に高い警戒感もって日米連携\n\n生活がすぐ変わる気がしないのに、目は止まる\n気にしてる？",
+        "consistency": {
+          "sets": [],
+          "forbids": [],
+          "requires": [],
+          "time": "any",
+          "weekdays": null
+        },
+        "slot": 5
+      },
+      "6": {
+        "id": "hot-1fca712ed1",
+        "kind": "hot",
+        "topic": "金融",
+        "theme": "news",
+        "text": "日米財務相、為替含め緊張感持って連携 「果断な措置取る」と片山氏\n\n積立の画面は開かなかった\nこういうニュース、見る派？",
+        "consistency": {
+          "sets": [],
+          "forbids": [],
+          "requires": [],
+          "time": "any",
+          "weekdays": null
+        },
+        "slot": 6
+      },
+      "7": {
+        "id": "hot-32bc8d4206",
+        "kind": "hot",
+        "topic": "金融",
+        "theme": "news",
+        "text": "片山財務相の発言に若干円安の反応 目新しものはなく\n\nで、毎月の積立額は何も変えてない\n動かす人いる？",
+        "consistency": {
+          "sets": [],
+          "forbids": [],
+          "requires": [],
+          "time": "any",
+          "weekdays": null
+        },
+        "slot": 7
+      },
+      "8": {
+        "id": "hot-d684045096",
+        "kind": "hot",
+        "topic": "金融",
+        "theme": "news",
+        "text": "日銀、追加利上げの公算 物価上振れ抑制、1．5％に 12月会合（時事通信）\n\n見出しだけ見て、中身は読んでない\n同じ人いる？",
+        "consistency": {
+          "sets": [],
+          "forbids": [],
+          "requires": [],
+          "time": "any",
+          "weekdays": null
+        },
+        "slot": 8
+      },
+      "9": {
+        "id": "hot-1b2693d197",
+        "kind": "hot",
+        "topic": "金融",
+        "theme": "news",
+        "text": "ドル高と円安に調整入る、日米財務相会談を控えて\n\n不安にはなるけど、今日やること増えない\nどう受け取ってる？",
+        "consistency": {
+          "sets": [],
+          "forbids": [],
+          "requires": [],
+          "time": "any",
+          "weekdays": null
+        },
+        "slot": 9
+      }
+    }
   }
 }
