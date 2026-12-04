@@ -19226,5 +19226,163 @@
         "slot": 9
       }
     }
+  },
+  "2026-12-05": {
+    "date": "2026-12-05",
+    "schedule": "E-chat-hot10",
+    "flags": [],
+    "yesterday_flags_carried": [],
+    "slots": {
+      "0": {
+        "id": "hot-bdf8a298dc",
+        "kind": "hot",
+        "topic": "金融",
+        "theme": "news",
+        "text": "日銀が今月利上げしても円安進行？ 日米財務相の会談後も161円台\n\n積立の画面は開かなかった\nこういうニュース、見る派？",
+        "consistency": {
+          "sets": [],
+          "forbids": [],
+          "requires": [],
+          "time": "any",
+          "weekdays": null
+        },
+        "slot": 0
+      },
+      "1": {
+        "id": "hot-ed9630e7e4",
+        "kind": "hot",
+        "topic": "金融",
+        "theme": "news",
+        "text": "日銀為替市況 午後５時時点、１６０円９３～９４銭のドル高・円安\n\nで、毎月の積立額は何も変えてない\n動かす人いる？",
+        "consistency": {
+          "sets": [],
+          "forbids": [],
+          "requires": [],
+          "time": "any",
+          "weekdays": null
+        },
+        "slot": 1
+      },
+      "2": {
+        "id": "hot-6b7c7090b5",
+        "kind": "hot",
+        "topic": "金融",
+        "theme": "news",
+        "text": "為替】これまでとは違う円安阻止介入局面\n\n見出しだけ見て、中身は読んでない\n同じ人いる？",
+        "consistency": {
+          "sets": [],
+          "forbids": [],
+          "requires": [],
+          "time": "any",
+          "weekdays": null
+        },
+        "slot": 2
+      },
+      "3": {
+        "id": "hot-902a81b546",
+        "kind": "hot",
+        "topic": "金融",
+        "theme": "news",
+        "text": "日経平均4日大引け＝7日ぶり反落、1665円安の5万9944円\n\n不安にはなるけど、今日やること増えない\nどう受け取ってる？",
+        "consistency": {
+          "sets": [],
+          "forbids": [],
+          "requires": [],
+          "time": "any",
+          "weekdays": null
+        },
+        "slot": 3
+      },
+      "4": {
+        "id": "hot-15d3a0f935",
+        "kind": "hot",
+        "topic": "金融",
+        "theme": "news",
+        "text": "ドル円一時１６１．１７レベルと高値を更新\n\nタイムラインで見て、証券アプリは閉じた\n開いた人いる？",
+        "consistency": {
+          "sets": [],
+          "forbids": [],
+          "requires": [],
+          "time": "any",
+          "weekdays": null
+        },
+        "slot": 4
+      },
+      "5": {
+        "id": "hot-63f230738d",
+        "kind": "hot",
+        "topic": "金融",
+        "theme": "news",
+        "text": "（まとめ）日経平均は1,665円安の59,944円で7日ぶりに反落 今晩は米雇用統計\n\n生活がすぐ変わる気がしないのに、目は止まる\n気にしてる？",
+        "consistency": {
+          "sets": [],
+          "forbids": [],
+          "requires": [],
+          "time": "any",
+          "weekdays": null
+        },
+        "slot": 5
+      },
+      "6": {
+        "id": "hot-4e1e31167e",
+        "kind": "hot",
+        "topic": "金融",
+        "theme": "news",
+        "text": "ドル高続くか、ＦＯＭＣが山場 米物価指標も\n\n積立の画面は開かなかった\nこういうニュース、見る派？",
+        "consistency": {
+          "sets": [],
+          "forbids": [],
+          "requires": [],
+          "time": "any",
+          "weekdays": null
+        },
+        "slot": 6
+      },
+      "7": {
+        "id": "hot-a16b4e9472",
+        "kind": "hot",
+        "topic": "金融",
+        "theme": "news",
+        "text": "ドル円、１６０円台半ばに下落 米雇用統計にドル安の反応\n\nで、毎月の積立額は何も変えてない\n動かす人いる？",
+        "consistency": {
+          "sets": [],
+          "forbids": [],
+          "requires": [],
+          "time": "any",
+          "weekdays": null
+        },
+        "slot": 7
+      },
+      "8": {
+        "id": "hot-ace99ba1d9",
+        "kind": "hot",
+        "topic": "金融",
+        "theme": "news",
+        "text": "ドル円のピボットは１６０．７０円付近\n\n見出しだけ見て、中身は読んでない\n同じ人いる？",
+        "consistency": {
+          "sets": [],
+          "forbids": [],
+          "requires": [],
+          "time": "any",
+          "weekdays": null
+        },
+        "slot": 8
+      },
+      "9": {
+        "id": "hot-9fef8f51b4",
+        "kind": "hot",
+        "topic": "金融",
+        "theme": "news",
+        "text": "FX/為替「CPI発表を控えるクローナはやや軟調\n\n不安にはなるけど、今日やること増えない\nどう受け取ってる？",
+        "consistency": {
+          "sets": [],
+          "forbids": [],
+          "requires": [],
+          "time": "any",
+          "weekdays": null
+        },
+        "slot": 9
+      }
+    }
   }
 }
