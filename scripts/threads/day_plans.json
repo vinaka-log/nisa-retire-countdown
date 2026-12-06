@@ -19542,5 +19542,163 @@
         "slot": 9
       }
     }
+  },
+  "2026-12-07": {
+    "date": "2026-12-07",
+    "schedule": "E-chat-hot10",
+    "flags": [],
+    "yesterday_flags_carried": [],
+    "slots": {
+      "0": {
+        "id": "hot-6f449f33a0",
+        "kind": "hot",
+        "topic": "金融",
+        "theme": "news",
+        "text": "日銀ETFの分配金が累計10兆円超 株主還元の恩恵、中銀にも\n\n積立の画面は開かなかった\nこういうニュース、見る派？",
+        "consistency": {
+          "sets": [],
+          "forbids": [],
+          "requires": [],
+          "time": "any",
+          "weekdays": null
+        },
+        "slot": 0
+      },
+      "1": {
+        "id": "hot-24d92b46d2",
+        "kind": "hot",
+        "topic": "金融",
+        "theme": "news",
+        "text": "速報】日銀、今月利上げ方針を政府に伝達\n\nで、毎月の積立額は何も変えてない\n動かす人いる？",
+        "consistency": {
+          "sets": [],
+          "forbids": [],
+          "requires": [],
+          "time": "any",
+          "weekdays": null
+        },
+        "slot": 1
+      },
+      "2": {
+        "id": "hot-1ddfd68ed7",
+        "kind": "hot",
+        "topic": "金融",
+        "theme": "news",
+        "text": "日銀 1.5%程度に今月利上げへ\n\n見出しだけ見て、中身は読んでない\n同じ人いる？",
+        "consistency": {
+          "sets": [],
+          "forbids": [],
+          "requires": [],
+          "time": "any",
+          "weekdays": null
+        },
+        "slot": 2
+      },
+      "3": {
+        "id": "hot-cd4e7082e0",
+        "kind": "hot",
+        "topic": "金融",
+        "theme": "news",
+        "text": "所得が伸び悩む「みんな貧乏」時代 NISAの利用格差をどう防ぐ\n\n不安にはなるけど、今日やること増えない\nどう受け取ってる？",
+        "consistency": {
+          "sets": [],
+          "forbids": [],
+          "requires": [],
+          "time": "any",
+          "weekdays": null
+        },
+        "slot": 3
+      },
+      "4": {
+        "id": "hot-ad14086263",
+        "kind": "hot",
+        "topic": "金融",
+        "theme": "news",
+        "text": "植田日銀、物価安定へ追加利上げか？ 18日元理事と徹底解説\n\nタイムラインで見て、証券アプリは閉じた\n開いた人いる？",
+        "consistency": {
+          "sets": [],
+          "forbids": [],
+          "requires": [],
+          "time": "any",
+          "weekdays": null
+        },
+        "slot": 4
+      },
+      "5": {
+        "id": "hot-8b2619f732",
+        "kind": "hot",
+        "topic": "金融",
+        "theme": "news",
+        "text": "独自】日銀、1.5％に今月利上げへ 物価抑制、37年ぶり年3回（共同通信）\n\n生活がすぐ変わる気がしないのに、目は止まる\n気にしてる？",
+        "consistency": {
+          "sets": [],
+          "forbids": [],
+          "requires": [],
+          "time": "any",
+          "weekdays": null
+        },
+        "slot": 5
+      },
+      "6": {
+        "id": "hot-99215445ca",
+        "kind": "hot",
+        "topic": "金融",
+        "theme": "news",
+        "text": "日経平均は荒い値動き、為替介入の警戒根強く 今週の市場・予定\n\n積立の画面は開かなかった\nこういうニュース、見る派？",
+        "consistency": {
+          "sets": [],
+          "forbids": [],
+          "requires": [],
+          "time": "any",
+          "weekdays": null
+        },
+        "slot": 6
+      },
+      "7": {
+        "id": "hot-5ddaacbdb9",
+        "kind": "hot",
+        "topic": "金融",
+        "theme": "news",
+        "text": "若年層でNISA取り崩す動き なぜ\n\nで、毎月の積立額は何も変えてない\n動かす人いる？",
+        "consistency": {
+          "sets": [],
+          "forbids": [],
+          "requires": [],
+          "time": "any",
+          "weekdays": null
+        },
+        "slot": 7
+      },
+      "8": {
+        "id": "hot-4fb365d8d0",
+        "kind": "hot",
+        "topic": "金融",
+        "theme": "news",
+        "text": "独自】日銀、1.5％に今月利上げへ 物価抑制、37年ぶり年3回 (共同通信)\n\n見出しだけ見て、中身は読んでない\n同じ人いる？",
+        "consistency": {
+          "sets": [],
+          "forbids": [],
+          "requires": [],
+          "time": "any",
+          "weekdays": null
+        },
+        "slot": 8
+      },
+      "9": {
+        "id": "hot-25d47178b6",
+        "kind": "hot",
+        "topic": "金融",
+        "theme": "news",
+        "text": "日銀、１・５％に今月利上げへ\n\n不安にはなるけど、今日やること増えない\nどう受け取ってる？",
+        "consistency": {
+          "sets": [],
+          "forbids": [],
+          "requires": [],
+          "time": "any",
+          "weekdays": null
+        },
+        "slot": 9
+      }
+    }
   }
 }
