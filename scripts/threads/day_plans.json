@@ -19858,5 +19858,163 @@
         "slot": 9
       }
     }
+  },
+  "2026-12-09": {
+    "date": "2026-12-09",
+    "schedule": "E-chat-hot10",
+    "flags": [],
+    "yesterday_flags_carried": [],
+    "slots": {
+      "0": {
+        "id": "hot-f7a1073c12",
+        "kind": "hot",
+        "topic": "金融",
+        "theme": "news",
+        "text": "日経平均株価はやがて最高値更新へ | 藤代 宏一 | 第一ライフ資産運用経済研究所\n\n積立の画面は開かなかった\nこういうニュース、見る派？",
+        "consistency": {
+          "sets": [],
+          "forbids": [],
+          "requires": [],
+          "time": "any",
+          "weekdays": null
+        },
+        "slot": 0
+      },
+      "1": {
+        "id": "hot-1a7cad60d1",
+        "kind": "hot",
+        "topic": "金融",
+        "theme": "news",
+        "text": "実質賃金の前年比増、「物価の落ち着きと賃上げの力強い動き」\n\nで、毎月の積立額は何も変えてない\n動かす人いる？",
+        "consistency": {
+          "sets": [],
+          "forbids": [],
+          "requires": [],
+          "time": "any",
+          "weekdays": null
+        },
+        "slot": 1
+      },
+      "2": {
+        "id": "hot-6e7ab699db",
+        "kind": "hot",
+        "topic": "金融",
+        "theme": "news",
+        "text": "ドル円のピボットは１６０．５０円付近\n\n見出しだけ見て、中身は読んでない\n同じ人いる？",
+        "consistency": {
+          "sets": [],
+          "forbids": [],
+          "requires": [],
+          "time": "any",
+          "weekdays": null
+        },
+        "slot": 2
+      },
+      "3": {
+        "id": "hot-dd969af34c",
+        "kind": "hot",
+        "topic": "金融",
+        "theme": "news",
+        "text": "（まとめ）日経平均は388円高の60,012円をつけ3営業日ぶりに反発\n\n不安にはなるけど、今日やること増えない\nどう受け取ってる？",
+        "consistency": {
+          "sets": [],
+          "forbids": [],
+          "requires": [],
+          "time": "any",
+          "weekdays": null
+        },
+        "slot": 3
+      },
+      "4": {
+        "id": "hot-c490628c30",
+        "kind": "hot",
+        "topic": "金融",
+        "theme": "news",
+        "text": "データでみるNISA普及の最新動向\n\nタイムラインで見て、証券アプリは閉じた\n開いた人いる？",
+        "consistency": {
+          "sets": [],
+          "forbids": [],
+          "requires": [],
+          "time": "any",
+          "weekdays": null
+        },
+        "slot": 4
+      },
+      "5": {
+        "id": "hot-677108927e",
+        "kind": "hot",
+        "topic": "金融",
+        "theme": "news",
+        "text": "PM】RBAは政策金利の据え置きを決定\n\n生活がすぐ変わる気がしないのに、目は止まる\n気にしてる？",
+        "consistency": {
+          "sets": [],
+          "forbids": [],
+          "requires": [],
+          "time": "any",
+          "weekdays": null
+        },
+        "slot": 5
+      },
+      "6": {
+        "id": "hot-d1f84a4011",
+        "kind": "hot",
+        "topic": "金融",
+        "theme": "news",
+        "text": "ドル円、１６０円台で膠着した展開 ＦＯＭＣの結果待ち\n\n積立の画面は開かなかった\nこういうニュース、見る派？",
+        "consistency": {
+          "sets": [],
+          "forbids": [],
+          "requires": [],
+          "time": "any",
+          "weekdays": null
+        },
+        "slot": 6
+      },
+      "7": {
+        "id": "hot-0f20ff92c8",
+        "kind": "hot",
+        "topic": "金融",
+        "theme": "news",
+        "text": "豪中銀、政策金利4.85％に据え置き 早期利下げ観測広がる\n\nで、毎月の積立額は何も変えてない\n動かす人いる？",
+        "consistency": {
+          "sets": [],
+          "forbids": [],
+          "requires": [],
+          "time": "any",
+          "weekdays": null
+        },
+        "slot": 7
+      },
+      "8": {
+        "id": "hot-469b9d6cf0",
+        "kind": "hot",
+        "topic": "金融",
+        "theme": "news",
+        "text": "ドル円１６０．６０近辺、ユーロドル１．０８５０近辺\n\n見出しだけ見て、中身は読んでない\n同じ人いる？",
+        "consistency": {
+          "sets": [],
+          "forbids": [],
+          "requires": [],
+          "time": "any",
+          "weekdays": null
+        },
+        "slot": 8
+      },
+      "9": {
+        "id": "hot-c7712710dc",
+        "kind": "hot",
+        "topic": "金融",
+        "theme": "news",
+        "text": "日本株】日経平均株価、ダブル底ではなくトリプル底か？225銘柄のパフォーマンスを検証\n\n不安にはなるけど、今日やること増えない\nどう受け取ってる？",
+        "consistency": {
+          "sets": [],
+          "forbids": [],
+          "requires": [],
+          "time": "any",
+          "weekdays": null
+        },
+        "slot": 9
+      }
+    }
   }
 }
